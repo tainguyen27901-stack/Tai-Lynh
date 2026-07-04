@@ -1,0 +1,41 @@
+{
+  "_comment": "Config for Tài & Lynh wedding site.",
+  "couple": { "groom": "Tài", "bride": "Lynh" },
+  "countdownTarget": "2026-07-19T10:30:00+07:00",
+  "hero": {
+    "heroImage": "/images/hero.png",
+    "background": "/images/hero.png",
+    "portraitLeft":  { "src": "/images/chuong_1.jpg", "label": "Tây Ninh" },
+    "portraitRight": { "src": "/images/chuong_3.jpg", "label": "Phú Yên" }
+  },
+  "story": {
+    "ch2_him": "/images/chuong_2_chu_re.jpg",
+    "ch2_her": "/images/chuong_2_co_dau.jpg",
+    "ch3":     "/images/chuong_3.jpg",
+    "ch4":     "/images/chuong_4.jpg",
+    "ch5":     "/images/chuong_5.jpg",
+    "ch6":     "/images/chuong_6.jpg"
+  },
+  "gallery": [
+  ],
+  "gifts": [
+    {
+      "id": "tai",
+      "name": "Tài",
+      "role": "Chú rể",
+      "bank": "Tpbank",
+      "account": "0021 4228 789",
+      "holder": "NGUYEN TAN TAI",
+      "qr": "/images/qr-groom.jpg"
+    },
+    {
+      "id": "lynh",
+      "name": "Lynh",
+      "role": "Cô dâu",
+      "bank": "Vietcombank",
+      "account": "1017325298",
+      "holder": "HUYNH KIEU PHUONG LINH",
+      "qr": "/images/qr-bride.jpg"
+    }
+  ]
+}
